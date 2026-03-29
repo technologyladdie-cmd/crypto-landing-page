@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Maedie's Boba Cuteness | 🧋</title>
+    <style>
+        /* Define cute and soft colors */
+        :root {
+            --cute-pink: #fdf2f8; /* Soft pink background */
+            --pastel-peach: #fecdd3; /* Header background */
+            --dark-brown: #78350f; /* Text color */
+            --sweet-highlight: #db2777; /* Price highlight */
+            --soft-white: #ffffff; /* Card background */
+        }
+
+        body {
+            font-family: 'Segoe UI', 'Roboto', 'Helvetica Neue', sans-serif;
+            margin: 0;
+            background-color: var(--cute-pink);
+            color: var(--dark-brown);
+            text-align: center;
+            overflow-x: hidden;
+        }
+
+        /* Cute Header Section */
+        header {
+            background-color: var(--pastel-peach);
+            padding: 60px 20px;
+            border-bottom-left-radius: 60px;
+            border-bottom-right-radius: 60px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+            margin-bottom: 30px;
+        }
+
+        h1 {
+            margin: 0;
+            font-size: 2.8rem;
+            color: #ffffff;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.1);
+        }
+
+        .tagline {
+            font-size: 1.1rem;
+            color: #ffffff;
+            opacity: 0.9;
+            margin-top: 10px;
+            font-style: italic;
+        }
+
+        /* Menu Section */
+        .menu-section {
+            padding: 20px;
+            max-width: 500px;
+            margin: auto;
+        }
+
+        h2 {
+            font-size: 2rem;
+            margin-bottom: 30px;
+            color: var(--sweet-highlight);
+        }
+
+        /* Cute Menu Cards */
+        .menu-card {
+            background-color: var(--soft-white);
+            padding: 25px;
+            border-radius: 30px; /* Really round corners */
+            margin-bottom: 25px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 6px 15px rgba(0,0,0,0.03);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            position: relative;
+            overflow: hidden;
+        }
+
+        /* Cute Hover Animation */
+        .menu-card:hover {
+            transform: scale(1.03);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.07);
+        }
+
+        .item-info {
+            text-align: left;
+        }
+
+        .item-name {
+            font-size: 1.3rem;
+            font-weight: bold;
+            color: var(--dark-brown);
+        }
+
+        .item-desc {
+            font-size: 0.9rem;
+            color: #a16207;
+            margin-top: 5px;
+        }
+
+        .price {
+            font-weight: bold;
+            color: var(--sweet-highlight);
+            font-size: 1.4rem;
+            background: #fdf2f8;
+            padding: 10px 20px;
+            border-radius: 50px;
+        }
+
+        /* Cute Order Button */
+        .order-btn {
+            background-color: var(--sweet-highlight);
+            color: white;
+            padding: 18px 50px;
+            border-radius: 60px;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 1.1rem;
+            display: inline-block;
+            margin-top: 30px;
+            box-shadow: 0 5px 15px rgba(219, 39, 119, 0.3);
+            transition: all 0.3s ease;
+        }
+
+        .order-btn:hover {
+            background-color: #be185d;
+            transform: translateY(-3px);
+            box-shadow: 0 8px 20px rgba(219, 39, 119, 0.4);
+        }
+
+        footer {
+            padding: 50px 20px;
+            font-size: 0.9rem;
+            color: var(--dark-brown);
+            opacity: 0.7;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>🧋 Maedie's Boba 🌸</h1>
+        <p class="tagline">The cutest sips in town!</p>
+    </header>
+
+    <section class="menu-section">
+        <h2>💖 Our Favorites</h2>
+        
+        <div class="menu-card">
+            <div class="item-info">
+                <div class="item-name">Milky Strawberry 🍓</div>
+                <div class="item-desc">Fresh strawberries & sweet cream</div>
+            </div>
+            <div class="price">₱140</div>
+        </div>
+
+        <div class="menu-card">
+            <div class="item-info">
+                <div class="item-name">Brown Sugar Baby 🐻</div>
+                <div class="item-desc">Chewy pearls in brown sugar syrup</div>
+            </div>
+            <div class="price">₱130</div>
+        </div>
+
+        <div class="menu-card">
+            <div class="item-info">
+                <div class="item-name">Taro Sweetie 💜</div>
+                <div class="item-desc">Creamy taro root & purple milk</div>
+            </div>
+            <div class="price">₱125</div>
+        </div>
+
+        <a href="#" class="order-btn">Treat Yourself 💖</a>
+    </section>
+
+    <footer>
+        <p>Made with 💖 by Maedie's Cute Code Shop. &copy; 2026</p>
+    </footer>
+
+</body>
+</html>
